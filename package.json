@@ -1,0 +1,39 @@
+{
+  "name": "directus-context-type",
+  "version": "1.0.7",
+  "description": "",
+  "license": "MIT",
+  "author": "Michail ivchenkov.michail@gmail.com",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/*"
+  ],
+  "keywords": [
+    "directus",
+    "typescript",
+    "api",
+    "context",
+    "type"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/nodemailer": "^6.4.17",
+    "typescript": "^5.8.3",
+    "@directus/errors": "^2.0.2",
+    "@directus/extensions": "^3.0.7",
+    "@directus/memory": "^3.0.7",
+    "@directus/schema": "^13.0.1",
+    "@directus/system-data": "^3.1.1",
+    "@directus/types": "^13.2.0",
+    "graphql": "^16.11.0",
+    "keyv": "^5.4.0",
+    "knex": "^3.1.0",
+    "nodemailer": "^7.0.5",
+    "sharp": "^0.34.3"
+  }
+}

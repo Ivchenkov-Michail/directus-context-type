@@ -1,0 +1,8 @@
+```ignore
+src/
+tests/
+tsconfig.json
+jest.config.js
+node_modules/
+.gitignore
+.git
